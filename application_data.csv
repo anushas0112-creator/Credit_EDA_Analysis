@@ -1,0 +1,501 @@
+SK_ID_CURR,TARGET,CODE_GENDER,AMT_INCOME_TOTAL,AMT_CREDIT,AMT_ANNUITY,NAME_EDUCATION_TYPE,NAME_INCOME_TYPE,NAME_FAMILY_STATUS,OCCUPATION_TYPE
+100000,0,M,434991,735714,13508,Secondary,Commercial associate,Single,Managers
+100001,1,M,469393,712708,21209,Secondary,Working,Married,Managers
+100002,1,M,320440,857324,9806,Incomplete higher,Working,Single,Laborers
+100003,1,F,468300,285371,15167,Incomplete higher,Working,Married,Drivers
+100004,1,F,468203,812275,47509,Secondary,Pensioner,Single,Laborers
+100005,1,F,360964,692858,11142,Incomplete higher,Working,Single,Sales staff
+100006,0,M,316792,712378,17332,Secondary,Commercial associate,Married,Drivers
+100007,1,M,345985,991775,40038,Higher education,Commercial associate,Single,Managers
+100008,1,F,130928,917502,22181,Higher education,Commercial associate,Married,Sales staff
+100009,0,F,62913,238220,22646,Incomplete higher,Commercial associate,Married,Managers
+100010,1,M,124462,553306,25618,Secondary,Pensioner,Single,Drivers
+100011,0,M,206488,63816,8640,Incomplete higher,Pensioner,Civil marriage,Laborers
+100012,1,M,114915,298979,6763,Secondary,Working,Single,Drivers
+100013,0,M,53680,988166,15499,Secondary,Working,Civil marriage,Managers
+100014,1,M,463656,342390,19793,Secondary,Working,Civil marriage,Laborers
+100015,1,F,83268,207713,10291,Incomplete higher,Pensioner,Single,Managers
+100016,1,M,365169,855472,35362,Higher education,Commercial associate,Single,Laborers
+100017,1,M,105407,762778,43650,Higher education,Working,Married,Drivers
+100018,1,M,350051,773072,23864,Incomplete higher,Commercial associate,Civil marriage,Sales staff
+100019,0,M,366220,910643,12723,Higher education,Working,Married,Sales staff
+100020,0,F,356219,157785,29721,Secondary,Pensioner,Civil marriage,Sales staff
+100021,1,F,220404,111396,11648,Incomplete higher,Pensioner,Civil marriage,Sales staff
+100022,0,F,330326,615112,29372,Incomplete higher,Commercial associate,Married,Managers
+100023,1,F,278602,576426,46130,Secondary,Pensioner,Civil marriage,Drivers
+100024,1,F,284570,624444,12577,Secondary,Pensioner,Civil marriage,Drivers
+100025,0,F,226931,485280,11839,Higher education,Commercial associate,Single,Laborers
+100026,1,F,298444,610337,5660,Secondary,Pensioner,Civil marriage,Laborers
+100027,0,F,76579,558118,34935,Incomplete higher,Pensioner,Married,Managers
+100028,1,F,271124,162093,38325,Incomplete higher,Working,Civil marriage,Managers
+100029,0,F,156627,525147,15781,Secondary,Pensioner,Civil marriage,Sales staff
+100030,0,F,415895,402649,19776,Incomplete higher,Pensioner,Civil marriage,Laborers
+100031,0,F,425870,148663,23226,Higher education,Commercial associate,Civil marriage,Laborers
+100032,0,M,426245,601502,36089,Incomplete higher,Pensioner,Civil marriage,Drivers
+100033,1,M,257781,325126,8174,Incomplete higher,Commercial associate,Single,Sales staff
+100034,1,M,270987,305298,11927,Higher education,Working,Civil marriage,Laborers
+100035,1,F,481690,161625,23553,Secondary,Working,Married,Laborers
+100036,1,F,300833,352672,40748,Higher education,Commercial associate,Single,Managers
+100037,1,M,370734,196019,42274,Secondary,Commercial associate,Single,Laborers
+100038,1,M,472776,264890,20040,Secondary,Commercial associate,Single,Drivers
+100039,1,F,290061,210058,28189,Secondary,Working,Civil marriage,Managers
+100040,1,M,279323,316332,29878,Incomplete higher,Commercial associate,Single,Sales staff
+100041,1,F,92953,391413,20919,Secondary,Commercial associate,Married,Managers
+100042,1,F,113095,289174,6671,Higher education,Working,Civil marriage,Sales staff
+100043,1,F,171223,618602,7050,Higher education,Pensioner,Single,Sales staff
+100044,1,M,316707,441103,6398,Secondary,Working,Civil marriage,Laborers
+100045,1,F,64137,845841,38930,Higher education,Commercial associate,Civil marriage,Drivers
+100046,0,M,133951,485475,20289,Higher education,Working,Single,Laborers
+100047,1,M,254514,982459,42997,Secondary,Pensioner,Single,Laborers
+100048,0,F,228779,333589,17914,Higher education,Working,Married,Drivers
+100049,1,M,206298,883927,5723,Incomplete higher,Pensioner,Married,Sales staff
+100050,0,F,172208,86783,30014,Higher education,Working,Married,Sales staff
+100051,1,F,373057,229305,39771,Higher education,Working,Single,Sales staff
+100052,1,F,444368,934485,21640,Incomplete higher,Pensioner,Married,Managers
+100053,1,F,192240,81964,17732,Incomplete higher,Commercial associate,Married,Drivers
+100054,1,M,190957,80460,16702,Secondary,Pensioner,Civil marriage,Sales staff
+100055,1,M,351679,713920,21560,Incomplete higher,Commercial associate,Married,Drivers
+100056,0,M,204501,390876,22196,Secondary,Commercial associate,Married,Laborers
+100057,1,F,362166,757484,34517,Incomplete higher,Commercial associate,Single,Drivers
+100058,0,M,99159,882485,40168,Secondary,Pensioner,Civil marriage,Drivers
+100059,1,M,64530,503261,46687,Higher education,Commercial associate,Single,Drivers
+100060,1,F,424382,953632,34491,Incomplete higher,Working,Single,Managers
+100061,1,F,291195,856060,47128,Secondary,Pensioner,Married,Sales staff
+100062,1,F,227315,186729,18546,Higher education,Commercial associate,Civil marriage,Managers
+100063,0,F,87474,588897,31977,Incomplete higher,Working,Civil marriage,Laborers
+100064,0,M,218864,212814,36992,Incomplete higher,Pensioner,Civil marriage,Laborers
+100065,1,M,424392,864179,13726,Higher education,Commercial associate,Married,Sales staff
+100066,1,M,418816,739437,22656,Incomplete higher,Working,Single,Laborers
+100067,0,F,101935,633316,20978,Incomplete higher,Working,Married,Sales staff
+100068,0,F,69753,999378,26887,Incomplete higher,Working,Single,Sales staff
+100069,0,F,141008,675443,10147,Higher education,Pensioner,Married,Laborers
+100070,1,M,78741,232414,24471,Secondary,Working,Civil marriage,Managers
+100071,1,F,56999,343350,36143,Higher education,Commercial associate,Married,Drivers
+100072,1,F,317938,554221,38431,Incomplete higher,Working,Single,Sales staff
+100073,0,F,147828,74547,31244,Secondary,Commercial associate,Single,Managers
+100074,0,F,439739,995899,30085,Secondary,Working,Single,Managers
+100075,1,F,188531,512373,43566,Higher education,Working,Married,Managers
+100076,1,F,376841,954177,43404,Incomplete higher,Pensioner,Married,Laborers
+100077,1,M,166794,686692,49648,Secondary,Commercial associate,Married,Laborers
+100078,0,F,370864,601960,40018,Higher education,Pensioner,Civil marriage,Drivers
+100079,1,F,251927,378701,45923,Incomplete higher,Commercial associate,Married,Sales staff
+100080,0,M,203466,335020,5622,Higher education,Pensioner,Married,Laborers
+100081,1,M,380249,858242,36578,Higher education,Commercial associate,Married,Managers
+100082,0,M,398521,883616,15838,Secondary,Commercial associate,Married,Managers
+100083,0,F,263663,493839,25333,Secondary,Working,Married,Laborers
+100084,0,M,68533,681231,16365,Secondary,Working,Single,Managers
+100085,0,M,272012,805940,35504,Secondary,Working,Single,Sales staff
+100086,1,M,282635,113647,41885,Higher education,Commercial associate,Single,Sales staff
+100087,0,M,292656,848940,15391,Secondary,Working,Civil marriage,Drivers
+100088,1,M,254242,731222,24511,Secondary,Commercial associate,Civil marriage,Managers
+100089,1,M,383887,803703,29264,Secondary,Commercial associate,Civil marriage,Managers
+100090,1,M,394748,228727,24350,Incomplete higher,Pensioner,Single,Drivers
+100091,1,F,86059,917707,8487,Incomplete higher,Pensioner,Single,Laborers
+100092,1,M,159044,864097,25180,Higher education,Commercial associate,Single,Managers
+100093,1,M,187944,951948,43027,Secondary,Pensioner,Single,Drivers
+100094,0,M,149006,750367,46127,Higher education,Commercial associate,Single,Drivers
+100095,1,F,144289,340465,15560,Secondary,Commercial associate,Civil marriage,Managers
+100096,1,M,380222,682695,8106,Incomplete higher,Working,Married,Sales staff
+100097,0,F,89666,949586,7862,Incomplete higher,Working,Single,Managers
+100098,1,M,359858,576079,40335,Higher education,Pensioner,Civil marriage,Drivers
+100099,0,F,423105,411988,40192,Secondary,Working,Single,Sales staff
+100100,1,M,336973,915440,18055,Secondary,Pensioner,Single,Drivers
+100101,1,F,188914,640153,25547,Incomplete higher,Pensioner,Married,Drivers
+100102,1,M,280387,226244,43641,Secondary,Working,Single,Managers
+100103,0,F,429848,309697,30936,Higher education,Commercial associate,Single,Sales staff
+100104,1,F,95997,955333,37354,Incomplete higher,Commercial associate,Civil marriage,Drivers
+100105,1,F,368562,775683,39127,Incomplete higher,Working,Married,Sales staff
+100106,1,F,376629,684495,24007,Incomplete higher,Commercial associate,Civil marriage,Drivers
+100107,1,F,296421,614284,20940,Incomplete higher,Commercial associate,Married,Sales staff
+100108,0,F,458453,911351,46250,Higher education,Working,Single,Drivers
+100109,1,M,395815,138675,38801,Higher education,Commercial associate,Civil marriage,Laborers
+100110,0,M,498342,167122,11232,Secondary,Commercial associate,Civil marriage,Managers
+100111,0,F,126810,481257,46490,Incomplete higher,Commercial associate,Civil marriage,Drivers
+100112,0,F,51627,308404,11605,Secondary,Pensioner,Married,Laborers
+100113,1,M,142983,943237,22332,Higher education,Commercial associate,Single,Managers
+100114,0,F,194167,937622,26303,Incomplete higher,Working,Single,Sales staff
+100115,1,M,80839,131571,27572,Higher education,Pensioner,Civil marriage,Laborers
+100116,1,F,404656,261999,13382,Higher education,Commercial associate,Married,Laborers
+100117,0,M,270168,246151,16089,Incomplete higher,Working,Civil marriage,Drivers
+100118,0,F,62928,492811,39221,Incomplete higher,Commercial associate,Single,Laborers
+100119,1,F,401392,61691,35691,Higher education,Working,Civil marriage,Sales staff
+100120,0,M,321406,775623,22700,Higher education,Commercial associate,Single,Laborers
+100121,1,F,328135,996797,11598,Secondary,Commercial associate,Single,Sales staff
+100122,0,F,139815,276937,48452,Incomplete higher,Commercial associate,Single,Drivers
+100123,1,M,253890,331954,31542,Secondary,Working,Civil marriage,Managers
+100124,1,F,61705,459033,23585,Secondary,Pensioner,Civil marriage,Sales staff
+100125,1,M,455522,751084,5016,Secondary,Commercial associate,Civil marriage,Managers
+100126,0,M,231668,491879,13842,Incomplete higher,Pensioner,Civil marriage,Drivers
+100127,1,M,461030,438137,13297,Higher education,Pensioner,Married,Managers
+100128,1,F,192005,345055,42437,Higher education,Pensioner,Married,Managers
+100129,1,F,387311,888867,9255,Incomplete higher,Commercial associate,Married,Laborers
+100130,0,M,100067,743312,9428,Incomplete higher,Pensioner,Married,Laborers
+100131,1,M,74123,117556,46516,Incomplete higher,Pensioner,Married,Drivers
+100132,1,F,362694,542968,30440,Secondary,Commercial associate,Single,Drivers
+100133,0,F,432107,995285,46898,Secondary,Working,Single,Drivers
+100134,1,M,365592,868098,49473,Incomplete higher,Pensioner,Married,Laborers
+100135,1,M,161144,965768,30248,Higher education,Working,Single,Drivers
+100136,0,F,230712,786883,22910,Higher education,Commercial associate,Civil marriage,Drivers
+100137,0,F,253007,50348,20969,Secondary,Commercial associate,Married,Managers
+100138,0,F,431620,107181,34198,Incomplete higher,Pensioner,Civil marriage,Managers
+100139,0,F,72839,222009,9184,Incomplete higher,Working,Married,Sales staff
+100140,0,M,374633,672178,6761,Incomplete higher,Working,Civil marriage,Sales staff
+100141,0,F,333614,223044,42075,Incomplete higher,Commercial associate,Married,Laborers
+100142,1,M,237876,439128,25126,Secondary,Pensioner,Civil marriage,Managers
+100143,0,M,440427,266826,39380,Incomplete higher,Commercial associate,Civil marriage,Managers
+100144,0,M,329531,672386,9263,Secondary,Working,Married,Drivers
+100145,1,F,360008,504735,29350,Secondary,Commercial associate,Civil marriage,Sales staff
+100146,0,F,464708,171526,42831,Secondary,Pensioner,Married,Laborers
+100147,0,M,102179,116436,23071,Secondary,Pensioner,Civil marriage,Laborers
+100148,0,F,102044,341659,18152,Higher education,Working,Civil marriage,Sales staff
+100149,1,F,467105,125696,22682,Incomplete higher,Pensioner,Married,Managers
+100150,1,F,474004,115177,19908,Secondary,Working,Single,Laborers
+100151,0,M,256822,612292,47145,Higher education,Commercial associate,Married,Laborers
+100152,0,M,414663,378156,45134,Incomplete higher,Pensioner,Civil marriage,Drivers
+100153,1,F,370320,997854,47503,Higher education,Working,Civil marriage,Managers
+100154,0,F,406112,382384,33845,Secondary,Commercial associate,Single,Managers
+100155,0,F,288962,811413,20718,Incomplete higher,Pensioner,Single,Drivers
+100156,0,M,419101,268158,9331,Higher education,Working,Civil marriage,Sales staff
+100157,1,M,189583,680088,34542,Incomplete higher,Commercial associate,Married,Sales staff
+100158,0,F,402297,914490,24469,Secondary,Commercial associate,Civil marriage,Drivers
+100159,0,M,356125,940933,41201,Incomplete higher,Commercial associate,Civil marriage,Sales staff
+100160,1,F,193364,525650,6983,Higher education,Working,Civil marriage,Sales staff
+100161,1,F,138253,640766,17829,Incomplete higher,Commercial associate,Single,Managers
+100162,0,M,231706,702035,17528,Higher education,Working,Single,Sales staff
+100163,1,M,208182,95742,34907,Secondary,Commercial associate,Married,Sales staff
+100164,0,F,50435,98870,23717,Secondary,Commercial associate,Civil marriage,Drivers
+100165,0,M,161352,361184,15976,Incomplete higher,Working,Civil marriage,Drivers
+100166,0,F,294628,848735,8256,Higher education,Working,Civil marriage,Laborers
+100167,0,M,224007,428364,47018,Incomplete higher,Working,Married,Managers
+100168,0,M,483458,594471,23892,Secondary,Commercial associate,Single,Managers
+100169,0,F,95053,760589,24715,Higher education,Commercial associate,Civil marriage,Drivers
+100170,1,M,175796,59584,36306,Higher education,Commercial associate,Civil marriage,Drivers
+100171,0,F,229460,83423,27396,Secondary,Pensioner,Single,Laborers
+100172,1,M,91761,689110,11947,Higher education,Pensioner,Single,Drivers
+100173,0,F,311695,86987,34661,Incomplete higher,Commercial associate,Civil marriage,Laborers
+100174,1,M,122519,212808,39546,Higher education,Pensioner,Married,Managers
+100175,1,F,459980,303204,31672,Incomplete higher,Pensioner,Married,Managers
+100176,0,F,69418,598046,33941,Secondary,Commercial associate,Single,Sales staff
+100177,0,F,382341,653853,8938,Higher education,Working,Civil marriage,Managers
+100178,0,M,158644,851058,24127,Secondary,Pensioner,Single,Managers
+100179,0,M,131299,255827,31390,Higher education,Pensioner,Married,Drivers
+100180,1,M,466237,993020,34721,Secondary,Commercial associate,Married,Managers
+100181,0,M,63651,786474,6949,Higher education,Commercial associate,Married,Managers
+100182,1,M,496667,503390,11288,Secondary,Working,Married,Laborers
+100183,1,F,304261,396444,33511,Higher education,Commercial associate,Civil marriage,Managers
+100184,0,M,301735,782069,7591,Higher education,Pensioner,Married,Managers
+100185,0,M,130975,512927,28759,Higher education,Pensioner,Single,Sales staff
+100186,1,M,112160,827107,10273,Incomplete higher,Working,Civil marriage,Managers
+100187,0,F,170351,845560,13747,Incomplete higher,Commercial associate,Single,Sales staff
+100188,1,F,324787,661525,24092,Higher education,Commercial associate,Single,Drivers
+100189,1,F,482275,583194,45174,Incomplete higher,Working,Single,Drivers
+100190,1,M,407407,465067,21097,Incomplete higher,Working,Civil marriage,Drivers
+100191,1,M,238707,974433,5356,Secondary,Pensioner,Single,Laborers
+100192,0,M,192645,117801,39417,Secondary,Commercial associate,Civil marriage,Managers
+100193,0,M,274992,647651,38578,Higher education,Working,Married,Sales staff
+100194,0,M,241107,757908,5362,Secondary,Working,Single,Drivers
+100195,1,M,282968,801811,45395,Incomplete higher,Commercial associate,Civil marriage,Managers
+100196,1,M,135994,79566,31821,Incomplete higher,Commercial associate,Civil marriage,Sales staff
+100197,0,M,298644,118332,14070,Incomplete higher,Working,Married,Sales staff
+100198,1,M,401865,612958,37059,Secondary,Pensioner,Civil marriage,Drivers
+100199,0,M,168787,517580,5042,Secondary,Pensioner,Single,Drivers
+100200,0,F,286320,750566,20353,Secondary,Pensioner,Single,Drivers
+100201,1,M,333363,541009,12404,Secondary,Commercial associate,Civil marriage,Laborers
+100202,0,M,127332,75032,20106,Secondary,Pensioner,Married,Sales staff
+100203,0,M,249032,75551,28187,Secondary,Pensioner,Single,Managers
+100204,1,M,367713,286249,44233,Higher education,Commercial associate,Civil marriage,Laborers
+100205,1,M,447620,511117,32035,Higher education,Pensioner,Single,Drivers
+100206,1,M,288072,761456,34704,Secondary,Pensioner,Civil marriage,Drivers
+100207,1,M,383681,720968,31705,Higher education,Pensioner,Married,Drivers
+100208,0,F,257933,422008,43579,Higher education,Commercial associate,Civil marriage,Drivers
+100209,1,M,442047,439054,30711,Incomplete higher,Working,Married,Laborers
+100210,0,F,125209,658228,35389,Secondary,Pensioner,Married,Sales staff
+100211,1,F,202370,999443,31713,Incomplete higher,Working,Married,Managers
+100212,0,F,376600,114716,17795,Incomplete higher,Pensioner,Married,Managers
+100213,1,M,112426,816500,26521,Higher education,Pensioner,Single,Drivers
+100214,1,F,74493,581449,39391,Higher education,Commercial associate,Married,Drivers
+100215,0,F,279310,661458,42046,Incomplete higher,Working,Married,Managers
+100216,1,M,213794,655493,17140,Secondary,Commercial associate,Civil marriage,Managers
+100217,1,F,381916,583040,10372,Higher education,Commercial associate,Single,Managers
+100218,0,F,366307,820118,45324,Higher education,Working,Single,Managers
+100219,1,M,69926,231082,38795,Incomplete higher,Pensioner,Single,Drivers
+100220,0,M,55938,190907,48408,Incomplete higher,Pensioner,Married,Drivers
+100221,1,M,154205,552199,15834,Secondary,Pensioner,Married,Drivers
+100222,0,F,189920,782417,36127,Secondary,Pensioner,Single,Sales staff
+100223,1,M,313852,247441,10179,Higher education,Pensioner,Civil marriage,Sales staff
+100224,0,M,231497,614225,24164,Incomplete higher,Working,Married,Managers
+100225,0,M,271142,748806,22398,Incomplete higher,Working,Civil marriage,Managers
+100226,1,F,318617,811889,38060,Higher education,Working,Married,Managers
+100227,0,F,468211,102783,33507,Secondary,Pensioner,Married,Managers
+100228,1,M,155829,845588,30349,Incomplete higher,Commercial associate,Civil marriage,Laborers
+100229,0,M,464890,433344,10369,Incomplete higher,Pensioner,Single,Managers
+100230,1,M,155193,428857,6304,Higher education,Pensioner,Single,Sales staff
+100231,1,F,142200,526444,23853,Incomplete higher,Pensioner,Married,Laborers
+100232,1,M,218272,534432,40237,Incomplete higher,Pensioner,Civil marriage,Laborers
+100233,1,M,286806,305380,28752,Higher education,Commercial associate,Married,Managers
+100234,0,F,182052,163446,34932,Secondary,Commercial associate,Civil marriage,Sales staff
+100235,1,M,466724,694174,6544,Higher education,Pensioner,Single,Laborers
+100236,1,M,145865,899178,14068,Secondary,Pensioner,Married,Sales staff
+100237,0,F,90103,531697,26758,Secondary,Pensioner,Civil marriage,Laborers
+100238,0,M,353956,613353,26820,Higher education,Pensioner,Single,Laborers
+100239,0,M,252998,723670,15483,Incomplete higher,Working,Single,Managers
+100240,0,F,126665,616787,15067,Secondary,Commercial associate,Single,Drivers
+100241,1,F,329173,707656,25087,Higher education,Commercial associate,Single,Sales staff
+100242,1,M,190150,728086,21260,Incomplete higher,Pensioner,Married,Sales staff
+100243,1,M,96653,908814,29137,Incomplete higher,Commercial associate,Married,Managers
+100244,0,F,399869,301463,19671,Higher education,Pensioner,Single,Laborers
+100245,0,M,415362,209607,46914,Secondary,Commercial associate,Civil marriage,Managers
+100246,1,M,241049,424643,40292,Higher education,Pensioner,Single,Drivers
+100247,0,M,276643,430208,14704,Secondary,Working,Married,Drivers
+100248,0,M,334658,479410,23747,Secondary,Pensioner,Married,Managers
+100249,1,F,107219,633083,28859,Higher education,Working,Single,Managers
+100250,0,F,474941,787973,7936,Secondary,Commercial associate,Single,Sales staff
+100251,0,F,321945,290987,47493,Secondary,Commercial associate,Married,Drivers
+100252,0,F,472306,821639,21857,Secondary,Working,Civil marriage,Drivers
+100253,0,M,491731,200902,28926,Higher education,Pensioner,Married,Laborers
+100254,1,F,140389,800881,31689,Incomplete higher,Pensioner,Single,Drivers
+100255,0,M,143340,174388,45415,Secondary,Commercial associate,Single,Drivers
+100256,1,M,470921,841138,19936,Secondary,Commercial associate,Civil marriage,Laborers
+100257,1,F,373929,809019,21186,Incomplete higher,Working,Married,Laborers
+100258,1,M,180870,91462,46576,Higher education,Pensioner,Civil marriage,Laborers
+100259,0,M,63619,335616,21661,Incomplete higher,Pensioner,Civil marriage,Managers
+100260,1,F,128554,216728,16146,Secondary,Working,Married,Laborers
+100261,0,M,358425,659835,33987,Higher education,Working,Married,Drivers
+100262,1,M,333264,219512,49708,Higher education,Working,Single,Sales staff
+100263,0,F,130917,457282,5776,Secondary,Pensioner,Married,Sales staff
+100264,0,F,73498,358463,10429,Higher education,Commercial associate,Civil marriage,Sales staff
+100265,0,F,390043,660005,35942,Higher education,Commercial associate,Single,Managers
+100266,0,F,331915,991237,42496,Secondary,Commercial associate,Civil marriage,Sales staff
+100267,0,F,374163,463928,19781,Higher education,Pensioner,Married,Drivers
+100268,0,F,474998,361885,40513,Incomplete higher,Pensioner,Single,Laborers
+100269,1,M,196367,492196,8279,Secondary,Working,Married,Laborers
+100270,1,M,144815,858934,10892,Higher education,Pensioner,Civil marriage,Sales staff
+100271,0,M,104517,892482,9616,Incomplete higher,Pensioner,Single,Drivers
+100272,0,M,62148,870086,36269,Secondary,Commercial associate,Married,Drivers
+100273,0,F,123001,613358,38703,Secondary,Pensioner,Married,Drivers
+100274,0,M,187612,366807,47825,Incomplete higher,Pensioner,Single,Sales staff
+100275,1,F,391905,476823,43408,Incomplete higher,Working,Single,Managers
+100276,0,M,367644,634572,9694,Incomplete higher,Pensioner,Civil marriage,Managers
+100277,0,M,103321,720707,29029,Secondary,Working,Married,Sales staff
+100278,0,F,338024,798286,25932,Incomplete higher,Pensioner,Single,Managers
+100279,1,F,227061,825604,45971,Secondary,Pensioner,Married,Laborers
+100280,1,F,427833,946449,30172,Secondary,Commercial associate,Single,Sales staff
+100281,0,F,189275,731532,5295,Incomplete higher,Commercial associate,Married,Sales staff
+100282,0,M,269551,436944,15900,Secondary,Pensioner,Civil marriage,Managers
+100283,1,F,478414,807211,28695,Higher education,Commercial associate,Single,Laborers
+100284,1,M,399512,592877,17726,Higher education,Pensioner,Single,Drivers
+100285,0,M,358513,171039,39956,Incomplete higher,Commercial associate,Civil marriage,Sales staff
+100286,1,M,176565,793687,47767,Incomplete higher,Pensioner,Civil marriage,Managers
+100287,0,M,286415,884233,36645,Secondary,Commercial associate,Single,Laborers
+100288,1,M,179337,312789,40096,Incomplete higher,Commercial associate,Single,Sales staff
+100289,1,M,284980,992305,11494,Secondary,Working,Single,Managers
+100290,1,M,202188,684285,19209,Higher education,Pensioner,Civil marriage,Laborers
+100291,0,F,251105,161335,11317,Secondary,Working,Civil marriage,Laborers
+100292,0,M,90448,799295,6102,Incomplete higher,Pensioner,Single,Drivers
+100293,1,M,404546,77885,49600,Higher education,Working,Civil marriage,Sales staff
+100294,0,F,391268,869945,38536,Higher education,Pensioner,Single,Laborers
+100295,1,F,71707,159948,38316,Higher education,Working,Married,Drivers
+100296,0,M,187287,58231,8187,Higher education,Pensioner,Single,Sales staff
+100297,1,M,333655,696088,27057,Secondary,Working,Married,Drivers
+100298,0,M,492325,743661,8534,Incomplete higher,Working,Married,Drivers
+100299,0,M,464688,845891,13102,Higher education,Working,Civil marriage,Sales staff
+100300,0,F,449001,473836,28239,Secondary,Commercial associate,Single,Laborers
+100301,1,M,192473,923386,14980,Incomplete higher,Pensioner,Married,Sales staff
+100302,1,M,77790,504515,33376,Incomplete higher,Pensioner,Married,Sales staff
+100303,1,F,112010,944387,26313,Incomplete higher,Pensioner,Civil marriage,Laborers
+100304,0,M,446366,765950,18456,Secondary,Working,Married,Laborers
+100305,0,M,160706,937798,28219,Higher education,Working,Civil marriage,Sales staff
+100306,0,M,221123,469946,30517,Higher education,Working,Civil marriage,Sales staff
+100307,0,F,310488,551932,12272,Secondary,Working,Married,Laborers
+100308,1,F,259385,586738,21935,Secondary,Working,Civil marriage,Sales staff
+100309,0,M,380042,649705,21530,Secondary,Working,Single,Managers
+100310,1,F,307935,331209,10239,Secondary,Working,Married,Sales staff
+100311,1,M,438492,954716,12280,Secondary,Pensioner,Single,Laborers
+100312,0,F,118968,875602,8943,Higher education,Commercial associate,Married,Laborers
+100313,0,M,51112,624863,23007,Secondary,Pensioner,Married,Sales staff
+100314,1,F,289104,743068,22765,Higher education,Working,Single,Managers
+100315,0,M,76632,806439,10843,Incomplete higher,Pensioner,Married,Laborers
+100316,1,F,175153,670707,41375,Higher education,Pensioner,Civil marriage,Drivers
+100317,1,F,389084,592017,14223,Higher education,Commercial associate,Married,Drivers
+100318,0,F,80052,529418,32383,Higher education,Pensioner,Single,Sales staff
+100319,1,F,196480,109723,25390,Secondary,Pensioner,Civil marriage,Laborers
+100320,1,M,380069,648120,20519,Higher education,Working,Single,Managers
+100321,0,F,102465,52999,19828,Incomplete higher,Working,Single,Sales staff
+100322,0,F,307617,885913,37893,Incomplete higher,Working,Single,Laborers
+100323,0,F,291862,451628,20776,Higher education,Pensioner,Single,Managers
+100324,1,M,411036,605660,13257,Incomplete higher,Working,Civil marriage,Sales staff
+100325,0,F,166033,298471,25515,Incomplete higher,Pensioner,Civil marriage,Laborers
+100326,0,M,427654,57922,45994,Higher education,Working,Single,Drivers
+100327,1,M,282738,319981,18152,Higher education,Pensioner,Single,Sales staff
+100328,1,F,420408,225366,43487,Higher education,Pensioner,Single,Managers
+100329,0,M,463222,225472,36963,Secondary,Commercial associate,Married,Managers
+100330,1,F,165560,947425,36983,Incomplete higher,Pensioner,Single,Sales staff
+100331,0,M,487613,626860,10506,Secondary,Commercial associate,Married,Drivers
+100332,0,F,83897,281586,21758,Secondary,Commercial associate,Married,Laborers
+100333,0,F,305943,546399,6659,Secondary,Pensioner,Single,Sales staff
+100334,0,M,88545,809099,35486,Higher education,Commercial associate,Married,Sales staff
+100335,0,M,296945,945038,46113,Incomplete higher,Pensioner,Married,Sales staff
+100336,0,F,211054,315482,48445,Incomplete higher,Pensioner,Civil marriage,Laborers
+100337,0,F,50694,145994,35855,Higher education,Working,Married,Sales staff
+100338,1,M,413971,182351,44491,Higher education,Working,Civil marriage,Laborers
+100339,0,M,495893,229636,31276,Secondary,Commercial associate,Civil marriage,Sales staff
+100340,1,M,146874,306708,46942,Secondary,Pensioner,Civil marriage,Sales staff
+100341,0,F,349667,271728,31727,Higher education,Pensioner,Married,Laborers
+100342,0,M,302329,444792,45525,Higher education,Working,Single,Laborers
+100343,0,F,204322,697978,38553,Incomplete higher,Working,Married,Drivers
+100344,1,F,402250,290469,39390,Secondary,Working,Civil marriage,Drivers
+100345,1,F,242037,682465,45655,Secondary,Working,Married,Sales staff
+100346,1,M,290569,146809,6328,Incomplete higher,Working,Single,Managers
+100347,0,M,257676,80221,44044,Higher education,Working,Single,Sales staff
+100348,1,M,56538,952952,5858,Incomplete higher,Working,Single,Drivers
+100349,1,F,260727,760767,10650,Incomplete higher,Commercial associate,Married,Sales staff
+100350,0,M,83570,551763,13577,Secondary,Commercial associate,Single,Laborers
+100351,0,F,193210,826954,9268,Higher education,Pensioner,Single,Managers
+100352,0,M,192455,893508,11162,Secondary,Working,Single,Sales staff
+100353,1,M,254685,720685,16689,Higher education,Commercial associate,Married,Managers
+100354,1,F,420819,692111,27907,Higher education,Pensioner,Civil marriage,Sales staff
+100355,1,M,470060,644669,18337,Secondary,Commercial associate,Married,Laborers
+100356,0,M,52998,81054,49997,Incomplete higher,Pensioner,Civil marriage,Sales staff
+100357,0,F,221421,441407,38246,Incomplete higher,Pensioner,Married,Managers
+100358,0,F,361320,183851,32460,Secondary,Working,Married,Managers
+100359,0,M,170864,412114,43118,Higher education,Pensioner,Civil marriage,Managers
+100360,0,M,83839,347598,10889,Secondary,Commercial associate,Civil marriage,Managers
+100361,0,M,193361,214273,10509,Secondary,Working,Civil marriage,Drivers
+100362,1,M,192280,383453,42783,Secondary,Pensioner,Civil marriage,Laborers
+100363,0,F,339050,673065,13523,Higher education,Commercial associate,Single,Managers
+100364,1,M,193686,976499,20434,Higher education,Commercial associate,Married,Managers
+100365,0,F,168023,139453,21653,Higher education,Pensioner,Single,Sales staff
+100366,1,F,360241,253984,27684,Incomplete higher,Commercial associate,Civil marriage,Laborers
+100367,0,F,360650,961398,13799,Incomplete higher,Commercial associate,Civil marriage,Sales staff
+100368,0,M,466199,415031,14062,Higher education,Commercial associate,Married,Drivers
+100369,1,M,330745,332430,35027,Secondary,Commercial associate,Married,Sales staff
+100370,0,F,195015,308720,47677,Higher education,Working,Single,Managers
+100371,0,F,227212,68326,20507,Secondary,Working,Single,Laborers
+100372,0,F,61906,817942,43599,Higher education,Commercial associate,Married,Sales staff
+100373,1,F,107560,483170,31292,Secondary,Working,Civil marriage,Sales staff
+100374,1,F,459753,695702,47241,Higher education,Commercial associate,Civil marriage,Managers
+100375,0,F,256886,935090,33127,Secondary,Working,Single,Managers
+100376,0,M,486900,68621,9281,Higher education,Pensioner,Married,Managers
+100377,1,F,456102,811765,6020,Secondary,Working,Single,Drivers
+100378,0,F,308480,905000,29655,Incomplete higher,Pensioner,Single,Managers
+100379,1,F,229411,160603,20649,Higher education,Pensioner,Single,Managers
+100380,1,F,237264,435453,14035,Secondary,Pensioner,Married,Sales staff
+100381,0,M,430843,816066,35702,Higher education,Commercial associate,Married,Laborers
+100382,0,M,420106,169803,35611,Higher education,Commercial associate,Married,Sales staff
+100383,0,F,56838,718213,36954,Incomplete higher,Working,Single,Drivers
+100384,1,F,286003,621209,31999,Secondary,Pensioner,Civil marriage,Sales staff
+100385,1,F,335460,389883,11442,Secondary,Commercial associate,Married,Sales staff
+100386,0,F,335573,213909,24277,Secondary,Working,Married,Laborers
+100387,1,F,367918,773584,24189,Incomplete higher,Working,Single,Sales staff
+100388,0,M,361557,373152,22746,Incomplete higher,Commercial associate,Married,Managers
+100389,1,M,74523,714433,35752,Incomplete higher,Commercial associate,Civil marriage,Managers
+100390,0,M,324734,137476,11920,Secondary,Commercial associate,Single,Managers
+100391,0,M,439701,529622,35813,Secondary,Pensioner,Single,Sales staff
+100392,1,M,230017,632958,5407,Higher education,Working,Single,Sales staff
+100393,1,F,208707,510888,21628,Incomplete higher,Commercial associate,Single,Sales staff
+100394,0,M,325403,729813,14270,Secondary,Pensioner,Civil marriage,Managers
+100395,0,M,388750,818802,39427,Higher education,Pensioner,Single,Sales staff
+100396,1,M,59837,446338,19896,Incomplete higher,Commercial associate,Married,Laborers
+100397,1,M,186533,77418,27630,Secondary,Working,Married,Managers
+100398,0,M,182402,253003,45742,Secondary,Pensioner,Single,Drivers
+100399,1,M,273410,217290,15494,Higher education,Commercial associate,Civil marriage,Drivers
+100400,1,M,485900,423090,33839,Secondary,Pensioner,Civil marriage,Sales staff
+100401,0,F,298737,732247,12296,Incomplete higher,Working,Single,Sales staff
+100402,0,F,261720,153625,26008,Secondary,Working,Civil marriage,Sales staff
+100403,0,F,248177,974467,7303,Incomplete higher,Pensioner,Single,Sales staff
+100404,1,F,80173,983345,15629,Incomplete higher,Commercial associate,Civil marriage,Sales staff
+100405,1,F,449461,420765,40323,Secondary,Working,Single,Laborers
+100406,0,F,417696,646726,28661,Incomplete higher,Working,Married,Managers
+100407,1,M,213228,650195,45528,Incomplete higher,Pensioner,Single,Sales staff
+100408,0,M,212412,138222,41813,Higher education,Commercial associate,Single,Drivers
+100409,1,F,135968,752906,13295,Secondary,Commercial associate,Civil marriage,Managers
+100410,0,F,167978,981432,25700,Higher education,Pensioner,Single,Drivers
+100411,1,F,402371,805028,23331,Higher education,Commercial associate,Single,Managers
+100412,0,F,136062,880539,42979,Secondary,Pensioner,Single,Sales staff
+100413,1,M,323728,118321,44665,Secondary,Pensioner,Single,Laborers
+100414,0,F,252416,242067,12797,Secondary,Pensioner,Civil marriage,Laborers
+100415,1,M,350216,360305,49412,Secondary,Commercial associate,Married,Managers
+100416,0,M,352710,971683,42780,Secondary,Pensioner,Single,Sales staff
+100417,1,M,176305,642586,47461,Incomplete higher,Pensioner,Civil marriage,Managers
+100418,1,M,127197,443022,29438,Incomplete higher,Commercial associate,Civil marriage,Laborers
+100419,0,F,296664,267110,47353,Incomplete higher,Commercial associate,Civil marriage,Laborers
+100420,1,M,341936,304524,28149,Incomplete higher,Commercial associate,Single,Sales staff
+100421,0,F,201818,837213,24406,Higher education,Commercial associate,Civil marriage,Drivers
+100422,1,M,269095,752609,40244,Higher education,Pensioner,Single,Managers
+100423,0,F,144929,965208,7658,Higher education,Working,Married,Laborers
+100424,0,M,414734,739425,40295,Secondary,Commercial associate,Married,Drivers
+100425,1,F,358760,601454,8133,Secondary,Commercial associate,Civil marriage,Laborers
+100426,1,F,368239,973756,22927,Incomplete higher,Working,Civil marriage,Laborers
+100427,1,M,321523,869418,49271,Incomplete higher,Commercial associate,Civil marriage,Laborers
+100428,1,F,349476,669438,35093,Secondary,Commercial associate,Single,Managers
+100429,0,M,63995,528471,28776,Secondary,Commercial associate,Single,Drivers
+100430,1,M,371790,733217,6389,Secondary,Commercial associate,Married,Managers
+100431,0,M,81853,91981,48620,Higher education,Working,Civil marriage,Laborers
+100432,1,M,481686,731395,10955,Higher education,Commercial associate,Married,Drivers
+100433,1,F,360947,922586,49243,Higher education,Pensioner,Married,Sales staff
+100434,1,F,130351,690261,31502,Secondary,Pensioner,Single,Drivers
+100435,0,M,334872,302931,45148,Incomplete higher,Commercial associate,Married,Sales staff
+100436,0,M,284471,428696,11278,Incomplete higher,Working,Married,Managers
+100437,0,M,135700,244688,14733,Secondary,Working,Civil marriage,Managers
+100438,1,M,156045,164911,48783,Higher education,Commercial associate,Civil marriage,Sales staff
+100439,1,M,69050,479642,20132,Secondary,Working,Married,Laborers
+100440,0,F,128767,606451,26139,Higher education,Working,Civil marriage,Sales staff
+100441,0,M,63431,963474,12434,Incomplete higher,Working,Married,Drivers
+100442,0,F,156176,893111,26116,Incomplete higher,Commercial associate,Civil marriage,Laborers
+100443,0,M,445525,397808,42130,Incomplete higher,Commercial associate,Single,Laborers
+100444,1,F,420005,653505,26440,Higher education,Commercial associate,Civil marriage,Sales staff
+100445,1,F,122731,884672,25655,Higher education,Commercial associate,Single,Managers
+100446,0,F,70196,338940,22190,Higher education,Commercial associate,Civil marriage,Managers
+100447,0,F,159101,71078,25270,Secondary,Working,Married,Laborers
+100448,1,F,134955,433722,7232,Higher education,Commercial associate,Civil marriage,Drivers
+100449,1,F,332213,911683,26609,Higher education,Pensioner,Single,Drivers
+100450,1,F,357557,913658,5888,Secondary,Pensioner,Civil marriage,Drivers
+100451,0,F,398514,183395,12641,Incomplete higher,Pensioner,Civil marriage,Laborers
+100452,0,F,286471,725698,20503,Incomplete higher,Working,Single,Laborers
+100453,1,F,205070,703565,47263,Secondary,Pensioner,Single,Drivers
+100454,0,F,245627,237191,21200,Secondary,Working,Single,Managers
+100455,0,F,155097,457780,41607,Secondary,Commercial associate,Civil marriage,Managers
+100456,0,F,439451,112755,6158,Incomplete higher,Working,Married,Drivers
+100457,0,M,216991,341086,37580,Higher education,Working,Single,Managers
+100458,1,M,194879,632669,42326,Incomplete higher,Working,Married,Sales staff
+100459,0,M,217313,344621,21012,Incomplete higher,Commercial associate,Civil marriage,Drivers
+100460,1,F,86864,785776,6915,Incomplete higher,Commercial associate,Civil marriage,Drivers
+100461,0,M,420221,703071,39533,Secondary,Commercial associate,Civil marriage,Drivers
+100462,1,M,81336,355295,41795,Incomplete higher,Working,Married,Drivers
+100463,1,M,259040,690746,49715,Incomplete higher,Pensioner,Single,Laborers
+100464,0,F,471691,381241,10205,Incomplete higher,Commercial associate,Single,Laborers
+100465,1,M,265896,452911,38734,Incomplete higher,Pensioner,Married,Managers
+100466,0,M,410139,383843,48472,Secondary,Pensioner,Civil marriage,Sales staff
+100467,0,F,448670,762959,48015,Secondary,Working,Civil marriage,Sales staff
+100468,0,M,206971,163334,8352,Higher education,Commercial associate,Single,Drivers
+100469,1,M,390943,774494,23993,Incomplete higher,Pensioner,Single,Laborers
+100470,0,M,122473,435517,23842,Incomplete higher,Working,Married,Drivers
+100471,1,F,286491,434731,7092,Incomplete higher,Working,Civil marriage,Drivers
+100472,0,M,258520,142454,31650,Secondary,Pensioner,Married,Drivers
+100473,0,M,358335,868628,16225,Incomplete higher,Pensioner,Married,Sales staff
+100474,0,F,91416,824941,45060,Higher education,Working,Single,Sales staff
+100475,1,F,123866,251141,12970,Higher education,Working,Civil marriage,Sales staff
+100476,0,F,359369,131417,33262,Incomplete higher,Pensioner,Civil marriage,Managers
+100477,1,M,407973,514585,28428,Higher education,Working,Civil marriage,Drivers
+100478,0,M,360205,292857,21016,Incomplete higher,Commercial associate,Single,Drivers
+100479,1,M,353254,118417,24320,Secondary,Working,Married,Sales staff
+100480,0,F,145831,775161,40140,Higher education,Pensioner,Married,Sales staff
+100481,0,F,91986,334969,20912,Incomplete higher,Pensioner,Single,Drivers
+100482,0,F,225277,534586,13698,Secondary,Working,Civil marriage,Sales staff
+100483,0,M,118753,395913,20127,Secondary,Pensioner,Single,Sales staff
+100484,1,M,495172,397105,30696,Higher education,Commercial associate,Civil marriage,Laborers
+100485,1,M,66778,273358,20372,Higher education,Commercial associate,Single,Managers
+100486,0,F,461256,360140,22119,Incomplete higher,Commercial associate,Married,Managers
+100487,0,M,497272,685021,5953,Secondary,Commercial associate,Married,Managers
+100488,0,F,217834,695231,18913,Higher education,Commercial associate,Married,Sales staff
+100489,0,F,172515,907097,9853,Secondary,Working,Single,Managers
+100490,0,M,148999,435276,9329,Higher education,Commercial associate,Civil marriage,Managers
+100491,1,F,169248,986307,16277,Higher education,Pensioner,Married,Drivers
+100492,1,M,95346,519627,33649,Secondary,Commercial associate,Single,Laborers
+100493,1,M,231478,532103,43506,Higher education,Working,Civil marriage,Drivers
+100494,0,M,400349,65130,32249,Incomplete higher,Commercial associate,Civil marriage,Managers
+100495,1,M,348300,924949,37746,Incomplete higher,Commercial associate,Single,Sales staff
+100496,0,F,352004,632244,40167,Incomplete higher,Commercial associate,Civil marriage,Laborers
+100497,1,M,150515,202520,9214,Higher education,Pensioner,Civil marriage,Sales staff
+100498,0,F,474691,812699,13395,Incomplete higher,Working,Married,Sales staff
+100499,1,F,379243,770179,16245,Higher education,Commercial associate,Married,Laborers
